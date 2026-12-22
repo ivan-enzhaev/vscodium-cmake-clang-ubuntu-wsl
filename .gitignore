@@ -1,2 +1,6 @@
+# Build Artifacts
 dist/
 compile_commands.json
+
+# IDE Metadata
+.cache/
